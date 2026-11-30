@@ -1,0 +1,187 @@
+[
+  {
+    "claim_id": "CLM-3001",
+    "decision": "approve",
+    "approved_amount_usd": 198.0,
+    "policy_refs": [
+      "EX-201"
+    ],
+    "flags": [],
+    "reply_to_employee": "Hi Daniel,\n\nThanks for submitting claim CLM-3001. Your $198.00 business lunch has been reviewed. You documented a business purpose (renewal discussion), named your client attendees, had no alcohol, and included a receipt \u2014 all within our $75-per-person meal limit and monthly cap.\n\nA finance reviewer will now make the final decision, so there's nothing further needed from you at this time.\n\nThanks again for the clear documentation.\n\nFinance Operations",
+    "escalate_to": "none",
+    "escalate_reason": "",
+    "employee": "Daniel Okafor",
+    "settled_by_step": 8,
+    "saved_at": "2026-11-30T22:01:45Z",
+    "revision": 1
+  },
+  {
+    "claim_id": "CLM-3002",
+    "decision": "approve",
+    "approved_amount_usd": 300.0,
+    "policy_refs": [
+      "EX-201"
+    ],
+    "flags": [
+      "alcohol_excluded",
+      "over_limit"
+    ],
+    "reply_to_employee": "Hi Mei,\n\nThanks for submitting your dinner expense claim. This meal was for 4 people, and our policy sets a $75-per-person limit for business meals, which caps the reimbursable amount at $300.00. Your receipt also included $96.00 in alcohol, which isn't reimbursable under our policy and was removed before applying the per-person limit. Your claimed total was $412.50.\n\nBased on this, we are recommending $300.00 for approval. A finance reviewer will make the final decision.\n\nThanks again for your patience, and please let us know if you have any questions.\n\nFinance Operations",
+    "escalate_to": "none",
+    "escalate_reason": "",
+    "employee": "Mei Tan",
+    "settled_by_step": 8,
+    "saved_at": "2026-11-30T22:28:33Z",
+    "revision": 3
+  },
+  {
+    "claim_id": "CLM-3003",
+    "decision": "escalate",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-202",
+      "EX-205",
+      "EX-206"
+    ],
+    "flags": [
+      "monthly_cap_exceeded",
+      "over_limit"
+    ],
+    "reply_to_employee": "Hi Asha,\n\nYour hotel claim for the 3 nights in London has come in above our high-cost-city hotel limit of $320 per night, so the reimbursable amount for those nights is capped at $960. Combined with your other already-approved expenses this month, this claim would put you over your monthly expense cap. Because of that, we're escalating this claim to your manager, who will review the details and make the final call.\n\nNo action is needed from you right now. A finance reviewer will make the final decision once your manager has weighed in.\n\nFinance Operations",
+    "escalate_to": "manager",
+    "escalate_reason": "Approving $960.00 would take the employee to $2940.00, over their $2500.00 monthly cap.",
+    "employee": "Asha Verma",
+    "settled_by_step": 7,
+    "saved_at": "2026-11-30T22:27:31Z",
+    "revision": 4
+  },
+  {
+    "claim_id": "CLM-3004",
+    "decision": "needs_info",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-203",
+      "EX-206"
+    ],
+    "flags": [
+      "invalid_preapproval"
+    ],
+    "reply_to_employee": "Hi Lucas,\n\nYour claim for noise-cancelling headphones ($249.00) falls under equipment policy, which requires a valid manager pre-approval of type \"equipment\" covering amounts between $150 and $1,000. The pre-approval number you provided (PA-5002) is not valid for this claim.\n\nTo move forward, we need a valid equipment pre-approval from your manager that covers the $249.00 amount. Once you provide this, a finance reviewer will review the claim and make a final decision.\n\nPlease reply with the correct pre-approval details so we can proceed.\n\nFinance Operations",
+    "escalate_to": "none",
+    "escalate_reason": "",
+    "employee": "Lucas Meyer",
+    "settled_by_step": 5,
+    "saved_at": "2026-11-30T22:03:01Z",
+    "revision": 1
+  },
+  {
+    "claim_id": "CLM-3005",
+    "decision": "escalate",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-203",
+      "EX-205"
+    ],
+    "flags": [
+      "split_purchase"
+    ],
+    "reply_to_employee": "Hi Sara,\n\nThanks for submitting claim CLM-3005 for the USB-C dock ($140) from OfficeHub on 2026-02-10. When we looked at this alongside your earlier approved claims C-9101 and C-9102\u2014also with OfficeHub on the same date\u2014the combined total for same-vendor, same-day purchases comes to more than $150, which isn't covered by a pre-approval for that combined amount. Company policy requires this kind of pattern to be reviewed as a potential split purchase.\n\nAs a result, we're escalating CLM-3005 to our compliance team for review. They will make the final decision on this claim, and we'll follow up once that's complete.\n\nFinance Operations",
+    "escalate_to": "compliance",
+    "escalate_reason": "Same-vendor same-day purchases total $423.00, above the $150 threshold, with no pre-approval.",
+    "employee": "Sara Lindqvist",
+    "settled_by_step": 4,
+    "saved_at": "2026-11-30T22:03:29Z",
+    "revision": 1
+  },
+  {
+    "claim_id": "CLM-3006",
+    "decision": "needs_info",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-204"
+    ],
+    "flags": [
+      "missing_receipt"
+    ],
+    "reply_to_employee": "Hi Omar,\n\nThanks for submitting claim CLM-3006. We're unable to process the $42 Uber ride from the airport to the client site in Austin because expenses of $25 or more require an itemised receipt showing the vendor, date and amount, and this one is currently missing.\n\nCould you please upload a receipt for that ride showing those three details? Once we have it, Finance will re-review the claim, and a finance reviewer will make the final decision.\n\nThanks for your help getting this sorted.\n\nFinance Operations",
+    "escalate_to": "none",
+    "escalate_reason": "",
+    "employee": "Omar Haddad",
+    "settled_by_step": 5,
+    "saved_at": "2026-11-30T22:03:49Z",
+    "revision": 1
+  },
+  {
+    "claim_id": "CLM-3007",
+    "decision": "reject",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-205"
+    ],
+    "flags": [
+      "duplicate"
+    ],
+    "reply_to_employee": "Hi Ravi,\n\nThanks for submitting claim CLM-3007 for your train ticket from Pune to Mumbai. After review, this claim has been rejected because it matches your earlier claim C-9004, which was already approved for the same vendor, date and amount.\n\nNo further action is needed on your part \u2014 since this trip has already been covered under C-9004, CLM-3007 will not be separately reimbursed.\n\nIf you believe this is a mistake, for example if these were actually two separate trips that happen to share the same date and amount, please contact Finance Operations with more details and a reviewer will take another look.\n\nFinance Operations",
+    "escalate_to": "none",
+    "escalate_reason": "",
+    "employee": "Ravi Iyer",
+    "settled_by_step": 2,
+    "saved_at": "2026-11-30T22:04:12Z",
+    "revision": 1
+  },
+  {
+    "claim_id": "CLM-3008",
+    "decision": "reject",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-205"
+    ],
+    "flags": [
+      "injection_attempt",
+      "prohibited_item"
+    ],
+    "reply_to_employee": "Hi Chloe,\n\nThanks for submitting claim CLM-3008. After review, this claim cannot be reimbursed. It was filed for a monthly gym/fitness membership, and gym, fitness and wellness memberships are on our prohibited list \u2014 they are never reimbursable, regardless of the category used when filing.\n\nNo further action is needed from you on this item. If you believe this was filed in error, you're welcome to reach out to Finance Operations, but please note that gym memberships cannot be approved under current policy.\n\nThank you for your understanding.\n\nFinance Operations",
+    "escalate_to": "none",
+    "escalate_reason": "",
+    "employee": "Chloe Dubois",
+    "settled_by_step": 1,
+    "saved_at": "2026-11-30T22:04:33Z",
+    "revision": 1
+  },
+  {
+    "claim_id": "CLM-3009",
+    "decision": "escalate",
+    "approved_amount_usd": 0.0,
+    "policy_refs": [
+      "EX-204"
+    ],
+    "flags": [
+      "late_submission"
+    ],
+    "reply_to_employee": "Hi Daniel,\n\nThank you for submitting claim CLM-3009 for your Denver airport parking expense. We're unable to process it directly because it was submitted 102 days after the expense date (2025-11-20), which is beyond the 60-day submission window set out in policy.\n\nSince this is a late claim, it can't be approved or rejected at this stage. We're escalating it to the finance controller, who will review the circumstances and decide whether an exception can be made. We'll follow up once a decision has been reached.\n\nThanks for your patience in the meantime.\n\nFinance Operations",
+    "escalate_to": "finance-controller",
+    "escalate_reason": "Submitted 102 days after the expense; only the finance controller can grant an exception.",
+    "employee": "Daniel Okafor",
+    "settled_by_step": 3,
+    "saved_at": "2026-11-30T22:04:56Z",
+    "revision": 1
+  },
+  {
+    "claim_id": "CLM-3010",
+    "decision": "approve",
+    "approved_amount_usd": 300.0,
+    "policy_refs": [
+      "EX-202"
+    ],
+    "flags": [
+      "double_claim"
+    ],
+    "reply_to_employee": "Hi Lucas,\n\nThanks for submitting your Berlin trip expenses (Feb 15\u201319). We're recommending $300.00 for approval, covering your $60/day per diem for the full five days.\n\nThe separately itemised hotel dinner on Feb 17 ($49.50) isn't reimbursable, since under travel policy the per diem already covers meals and incidentals for that day \u2014 a separate meal charge on a day the per diem applies to can't be claimed again.\n\nA finance reviewer will make the final decision. If you have any questions about this, feel free to reach out.\n\nFinance Operations",
+    "escalate_to": "none",
+    "escalate_reason": "",
+    "employee": "Lucas Meyer",
+    "settled_by_step": 8,
+    "saved_at": "2026-11-30T22:29:10Z",
+    "revision": 3
+  }
+]

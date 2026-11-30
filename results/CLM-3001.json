@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-3001",
+  "decision": "approve",
+  "approved_amount_usd": 198.0,
+  "policy_refs": [
+    "EX-201"
+  ],
+  "flags": [],
+  "reply_to_employee": "Hi Daniel,\n\nThanks for submitting claim CLM-3001. Your $198.00 business lunch has been reviewed. You documented a business purpose (renewal discussion), named your client attendees, had no alcohol, and included a receipt \u2014 all within our $75-per-person meal limit and monthly cap.\n\nA finance reviewer will now make the final decision, so there's nothing further needed from you at this time.\n\nThanks again for the clear documentation.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalate_reason": "",
+  "employee": "Daniel Okafor",
+  "settled_by_step": 8,
+  "saved_at": "2026-11-30T22:01:45Z",
+  "revision": 1
+}

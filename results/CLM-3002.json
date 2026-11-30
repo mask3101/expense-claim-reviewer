@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-3002",
+  "decision": "approve",
+  "approved_amount_usd": 300.0,
+  "policy_refs": [
+    "EX-201"
+  ],
+  "flags": [
+    "alcohol_excluded",
+    "over_limit"
+  ],
+  "reply_to_employee": "Hi Mei,\n\nThanks for submitting your dinner expense claim. This meal was for 4 people, and our policy sets a $75-per-person limit for business meals, which caps the reimbursable amount at $300.00. Your receipt also included $96.00 in alcohol, which isn't reimbursable under our policy and was removed before applying the per-person limit. Your claimed total was $412.50.\n\nBased on this, we are recommending $300.00 for approval. A finance reviewer will make the final decision.\n\nThanks again for your patience, and please let us know if you have any questions.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalate_reason": "",
+  "employee": "Mei Tan",
+  "settled_by_step": 8,
+  "saved_at": "2026-11-30T22:28:33Z",
+  "revision": 3
+}

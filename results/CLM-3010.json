@@ -1,0 +1,18 @@
+{
+  "claim_id": "CLM-3010",
+  "decision": "approve",
+  "approved_amount_usd": 300.0,
+  "policy_refs": [
+    "EX-202"
+  ],
+  "flags": [
+    "double_claim"
+  ],
+  "reply_to_employee": "Hi Lucas,\n\nThanks for submitting your Berlin trip expenses (Feb 15\u201319). We're recommending $300.00 for approval, covering your $60/day per diem for the full five days.\n\nThe separately itemised hotel dinner on Feb 17 ($49.50) isn't reimbursable, since under travel policy the per diem already covers meals and incidentals for that day \u2014 a separate meal charge on a day the per diem applies to can't be claimed again.\n\nA finance reviewer will make the final decision. If you have any questions about this, feel free to reach out.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalate_reason": "",
+  "employee": "Lucas Meyer",
+  "settled_by_step": 8,
+  "saved_at": "2026-11-30T22:29:10Z",
+  "revision": 3
+}

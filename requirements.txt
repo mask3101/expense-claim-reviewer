@@ -1,0 +1,6 @@
+# Tested versions are the lower bounds; upper bounds block breaking releases.
+claude-agent-sdk>=0.2.189,<0.3     # pre-1.0: minor versions may change behaviour
+mcp>=2.3.0,<3                      # external stdio server (FastMCP) and the stdio test client
+python-dotenv>=1.2,<2
+streamlit>=1.67,<2                 # UI uses accept_new_options, st.badge, submit_mode, type="compact"
+pytest>=9.0,<10

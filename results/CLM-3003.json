@@ -1,0 +1,21 @@
+{
+  "claim_id": "CLM-3003",
+  "decision": "escalate",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-202",
+    "EX-205",
+    "EX-206"
+  ],
+  "flags": [
+    "monthly_cap_exceeded",
+    "over_limit"
+  ],
+  "reply_to_employee": "Hi Asha,\n\nYour hotel claim for the 3 nights in London has come in above our high-cost-city hotel limit of $320 per night, so the reimbursable amount for those nights is capped at $960. Combined with your other already-approved expenses this month, this claim would put you over your monthly expense cap. Because of that, we're escalating this claim to your manager, who will review the details and make the final call.\n\nNo action is needed from you right now. A finance reviewer will make the final decision once your manager has weighed in.\n\nFinance Operations",
+  "escalate_to": "manager",
+  "escalate_reason": "Approving $960.00 would take the employee to $2940.00, over their $2500.00 monthly cap.",
+  "employee": "Asha Verma",
+  "settled_by_step": 7,
+  "saved_at": "2026-11-30T22:27:31Z",
+  "revision": 4
+}

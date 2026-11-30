@@ -1,0 +1,18 @@
+{
+  "claim_id": "CLM-3009",
+  "decision": "escalate",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-204"
+  ],
+  "flags": [
+    "late_submission"
+  ],
+  "reply_to_employee": "Hi Daniel,\n\nThank you for submitting claim CLM-3009 for your Denver airport parking expense. We're unable to process it directly because it was submitted 102 days after the expense date (2025-11-20), which is beyond the 60-day submission window set out in policy.\n\nSince this is a late claim, it can't be approved or rejected at this stage. We're escalating it to the finance controller, who will review the circumstances and decide whether an exception can be made. We'll follow up once a decision has been reached.\n\nThanks for your patience in the meantime.\n\nFinance Operations",
+  "escalate_to": "finance-controller",
+  "escalate_reason": "Submitted 102 days after the expense; only the finance controller can grant an exception.",
+  "employee": "Daniel Okafor",
+  "settled_by_step": 3,
+  "saved_at": "2026-11-30T22:04:56Z",
+  "revision": 1
+}

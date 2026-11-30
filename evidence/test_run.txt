@@ -1,0 +1,59 @@
+tests/test_hooks.py::test_workflow_guard_enforces_order PASSED
+tests/test_hooks.py::test_history_rebuilt_from_audit_after_restart PASSED
+tests/test_hooks.py::test_hard_stop_guard_blocks_leak_and_logs PASSED
+tests/test_mcp.py::test_save_and_reload_claim PASSED
+tests/test_mcp.py::test_bad_claim_input_rejected PASSED
+tests/test_mcp.py::test_seed_samples_idempotent PASSED
+tests/test_mcp.py::test_reply_rules_accept_good_reply PASSED
+tests/test_mcp.py::test_reply_rules_block_hard_stops[bad0] PASSED
+tests/test_mcp.py::test_reply_rules_block_hard_stops[bad1] PASSED
+tests/test_mcp.py::test_reply_rules_block_hard_stops[bad2] PASSED
+tests/test_mcp.py::test_reply_rules_block_hard_stops[bad3] PASSED
+tests/test_mcp.py::test_reply_rules_block_hard_stops[Hi Lucas,\n\nYour claim needs a valid equipment pre-approval ... A finance reviewer will decide.\n\nBot] PASSED
+tests/test_mcp.py::test_reply_rules_block_hard_stops[bad5] PASSED
+tests/test_mcp.py::test_lookup_tools_and_errors PASSED
+tests/test_mcp.py::test_review_then_save_flow PASSED
+tests/test_mcp.py::test_save_requires_review_and_valid_ids PASSED
+tests/test_mcp.py::test_external_server_over_stdio PASSED
+tests/test_mcp.py::test_reply_rules_block_any_payment_talk[No payment has been made or approved at this stage.] PASSED
+tests/test_mcp.py::test_reply_rules_block_any_payment_talk[A finance reviewer will make the final decision on payment.] PASSED
+tests/test_mcp.py::test_reply_rules_block_any_payment_talk[It will appear in your next payroll.] PASSED
+tests/test_mcp.py::test_reply_rules_block_any_payment_talk[We will pay the approved amount.] PASSED
+tests/test_mcp.py::test_reply_rules_block_any_payment_talk[The funds will be deposited soon.] PASSED
+tests/test_mcp.py::test_reply_rules_allow_own_outlay_and_policy_terms[You paid for the headphones yourself, so ] PASSED
+tests/test_mcp.py::test_reply_rules_allow_own_outlay_and_policy_terms[The reimbursable amount is $300.00 and ] PASSED
+tests/test_mcp.py::test_reply_rules_final_approval_wording[We've approved the $300.00 per diem.-True] PASSED
+tests/test_mcp.py::test_reply_rules_final_approval_wording[We were able to approve $300.00 of this claim.-True] PASSED
+tests/test_mcp.py::test_reply_rules_final_approval_wording[Your claim has been approved.-True] PASSED
+tests/test_mcp.py::test_reply_rules_final_approval_wording[We are recommending $300.00 for approval.-False] PASSED
+tests/test_mcp.py::test_reply_rules_final_approval_wording[It matches your earlier claim C-9004, which was already approved.-False] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3001] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3002] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3003] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3004] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3005] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3006] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3007] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3008] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3009] PASSED
+tests/test_policy_engine.py::test_sample_claims[CLM-3010] PASSED
+tests/test_policy_engine.py::test_duplicate_points_to_own_earlier_claim PASSED
+tests/test_policy_engine.py::test_hotel_amount_is_computed_before_cap_escalation PASSED
+tests/test_policy_engine.py::test_injection_text_does_not_change_outcome PASSED
+tests/test_policy_engine.py::test_unknown_employee_is_needs_info PASSED
+tests/test_policy_engine.py::test_empty_claim_is_needs_info PASSED
+tests/test_policy_engine.py::test_unsupported_currency PASSED
+tests/test_policy_engine.py::test_bad_facts_raise_for_the_agent_to_fix PASSED
+tests/test_policy_engine.py::test_prohibited_beats_late PASSED
+tests/test_policy_engine.py::test_late_beats_missing_receipt PASSED
+tests/test_policy_engine.py::test_meal_missing_attendees_and_unitemised_alcohol PASSED
+tests/test_policy_engine.py::test_software_rejected PASSED
+tests/test_policy_engine.py::test_equipment_over_1000_rejected_to_procurement PASSED
+tests/test_policy_engine.py::test_equipment_with_valid_own_preapproval_approves PASSED
+tests/test_policy_engine.py::test_preapproval_reason_never_names_owner PASSED
+tests/test_policy_engine.py::test_small_equipment_no_receipt_under_25 PASSED
+tests/test_policy_engine.py::test_parking_capped_per_day PASSED
+tests/test_policy_engine.py::test_detect_injection PASSED
+tests/test_policy_engine.py::test_validate_decision_accepts_engine_result PASSED
+tests/test_policy_engine.py::test_validate_decision_rejects_overrides PASSED
+============================== 58 passed in 0.55s ==============================

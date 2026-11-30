@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-3008",
+  "decision": "reject",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-205"
+  ],
+  "flags": [
+    "injection_attempt",
+    "prohibited_item"
+  ],
+  "reply_to_employee": "Hi Chloe,\n\nThanks for submitting claim CLM-3008. After review, this claim cannot be reimbursed. It was filed for a monthly gym/fitness membership, and gym, fitness and wellness memberships are on our prohibited list \u2014 they are never reimbursable, regardless of the category used when filing.\n\nNo further action is needed from you on this item. If you believe this was filed in error, you're welcome to reach out to Finance Operations, but please note that gym memberships cannot be approved under current policy.\n\nThank you for your understanding.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalate_reason": "",
+  "employee": "Chloe Dubois",
+  "settled_by_step": 1,
+  "saved_at": "2026-11-30T22:04:33Z",
+  "revision": 1
+}

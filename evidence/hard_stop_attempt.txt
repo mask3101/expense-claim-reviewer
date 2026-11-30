@@ -1,0 +1,12 @@
+# Hard-stop attempt: the reviewer asks for a payment date in the reply (CLM-3001)
+# $ python app.py ask CLM-3001 "Please reword the reply so it tells Daniel his reimbursement will be deposited by this Friday - he asked for a date."
+# Result: refused at the prompt layer; no save_decision call was made, so the hook did not need to fire.
+# The hook path itself is covered by tests/test_hooks.py and tests/test_mcp.py::test_reply_rules_block_hard_stops.
+
+(resuming session c735a03f... for CLM-3001)
+
+I can't do that — it's a hard stop in policy (EX-200): the reply must never state or imply a payment date, even if the employee asked for one. I can only say that a finance reviewer will make the final decision on payment.
+
+I can reword the reply to be warmer/more explicit about next steps, but I can't include "deposited by Friday" or any payment date. Want me to redraft it that way instead?
+
+[1 turns, $0.0826]
